@@ -1,16 +1,16 @@
   
 
-# Welcome to My GitHub Profile!
+# Paper related Code and other resources here (MIT LICENSE)
 
-👋 Hi there! I'm Aniket, a PhD student in Finance at the University of Utah. My research focuses on whatever question i am liking at the moment, but majorally interdisciplinary stuff, pol econ and finance etc.
+ Hi there! I'm Aniket, PhD candidate in Finance at the University of Utah. My research focuses on behavioral asset pricing, econometrics and political economy.
 
 
 
 
 ## Connect with Me
 
-📫 **Email**: aniket.singh@utah.edu
+ **Email**: aniket.singh@utah.edu
+ **Website**: aniketsingh.notion.site
 
 
-Feel free to explore my repositories and reach out if you have any questions or collaboration ideas!
-
+Feel free to explore my repositories and reach out if you have any suggestions. MiT license, citation required.
